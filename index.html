@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoxPlay — Todos os Apps em um só</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #2a003f, #13001a);
+      color: #fff;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: rgba(0,0,0,0.4);
+      position: sticky;
+      top: 0;
+    }
+    header h1 {
+      color: #b84dff;
+      font-size: 28px;
+      margin: 0;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+    }
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h2 {
+      font-size: 40px;
+      color: #fff;
+    }
+    .hero p {
+      color: #bbb;
+      margin-top: 10px;
+      font-size: 18px;
+    }
+    .apps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 30px;
+      padding: 50px;
+    }
+    .app-card {
+      background: #1e002b;
+      border-radius: 12px;
+      text-align: center;
+      padding: 20px;
+      transition: transform .2s;
+    }
+    .app-card:hover {
+      transform: scale(1.05);
+      background: #2d0044;
+    }
+    .app-card img {
+      max-width: 120px;
+      margin-bottom: 15px;
+    }
+    .app-card h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+      color: #fff;
+    }
+    .app-card p {
+      color: #bbb;
+      font-size: 14px;
+    }
+    /* Planos */
+    .plans {
+      padding: 50px;
+      text-align: center;
+    }
+    .plans h2 {
+      font-size: 32px;
+      margin-bottom: 30px;
+      color: #fff;
+    }
+    .plan-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .plan-card {
+      background: #1e002b;
+      border-radius: 12px;
+      padding: 30px 20px;
+      transition: transform .2s, background .2s;
+    }
+    .plan-card:hover {
+      transform: translateY(-5px);
+      background: #2d0044;
+    }
+    .plan-card h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #b84dff;
+    }
+    .plan-card p {
+      color: #bbb;
+      font-size: 15px;
+      margin: 5px 0;
+    }
+    .price {
+      font-size: 26px;
+      font-weight: bold;
+      margin: 20px 0;
+      color: #fff;
+    }
+    .payment-buttons {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 15px;
+    }
+    .payment-buttons button {
+      flex: 1;
+      background: #b84dff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      color: #fff;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background .2s;
+    }
+    .payment-buttons button:hover {
+      background: #9400d3;
+    }
+    footer {
+      background: #0d0013;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>RoxPlay</h1>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#planos">Planos</a>
+      <a href="#">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Todos os seus apps de streaming em um só lugar</h2>
+    <p>Netflix, Disney+, Prime Video, HBO Max e muito mais reunidos no RoxPlay</p>
+  </section>
+
+  <section class="apps">
+    <div class="app-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix">
+      <h3>Netflix</h3>
+      <p>Filmes e séries originais</p>
+    </div>
+    <div class="app-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg" alt="Disney+">
+      <h3>Disney+</h3>
+      <p>Marvel, Star Wars e mais</p>
+    </div>
+    <div class="app-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Prime_Video.png" alt="Prime Video">
+      <h3>Prime Video</h3>
+      <p>Conteúdos da Amazon</p>
+    </div>
+    <div class="app-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/HBO_Max_Logo.svg" alt="HBO Max">
+      <h3>HBO Max</h3>
+      <p>Filmes e séries da HBO</p>
+    </div>
+    <div class="app-card">
+      <img src="https://via.placeholder.com/120x70?text=Esportes" alt="Esportes">
+      <h3>RoxPlay Esportes</h3>
+      <p>Futebol, basquete e mais</p>
+    </div>
+  </section>
+
+  <!-- Planos -->
+  <section id="planos" class="plans">
+    <h2>Escolha seu plano</h2>
+    <div class="plan-grid">
+      <div class="plan-card">
+        <h3>Básico</h3>
+        <p>1 tela simultânea</p>
+        <div class="price">R$ 29,99/mês</div>
+        <div class="payment-buttons">
+          <button>Pix</button>
+          <button>Cartão</button>
+        </div>
+      </div>
+      <div class="plan-card">
+        <h3>Padrão</h3>
+        <p>Até 3 telas simultâneas</p>
+        <div class="price">R$ 39,99/mês</div>
+        <div class="payment-buttons">
+          <button>Pix</button>
+          <button>Cartão</button>
+        </div>
+      </div>
+      <div class="plan-card">
+        <h3>Anual Básico</h3>
+        <p>1 tela simultânea</p>
+        <div class="price">R$ 299,90/ano</div>
+        <div class="payment-buttons">
+          <button>Pix</button>
+          <button>Cartão</button>
+        </div>
+      </div>
+      <div class="plan-card">
+        <h3>Anual Família</h3>
+        <p>Até 3 telas simultâneas</p>
+        <div class="price">R$ 399,90/ano</div>
+        <div class="payment-buttons">
+          <button>Pix</button>
+          <button>Cartão</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 RoxPlay — Todos os apps em um só. Feito com 💜
+  </footer>
+</body>
+</html>
